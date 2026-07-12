@@ -1,0 +1,101 @@
+<!-- Main Layout -->
+<main class="main-layout">
+
+    <!-- Left: Video Player + Timeline -->
+    <section class="player-section">
+        <div class="video-wrapper">
+            <video id="mainVideo" class="video-element">
+                <source src="/videos/video_2.mp4" type="video/mp4" />
+                Your browser does not support HTML5 video.
+            </video>
+            <div class="video-overlay" id="videoOverlay">
+                <div class="overlay-icon" id="overlayIcon">▶</div>
+            </div>
+        </div>
+
+        <div id="start-record-btn-wrapper">
+            <button (click)="togglePlay()" id="start-record-btn">record</button>
+        </div>
+        
+    </section>
+
+    <!-- Right: Metrics Panel -->
+    <aside class="metrics-panel">
+
+        <!-- Summary Cards -->
+        <div class="metric-cards">
+            <!-- FACE DETECTION METRICS   -->
+            <div class="metric-card" id="cardViews">
+                 <h4 class="metric-label">Face Detection</h4>
+                <div class="metric-info">
+                    <div class="metric-value" id="totalViews">
+                        <label>Occlusions:<span>0</span></label>
+                        <label>Non-Occlusions:<span>0</span></label>
+                        <label><a href="#">show more info</a></label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- WEAPON DETECTION METRICS  -->
+            <div class="metric-card" id="cardWatchTime">
+                <h4 class="metric-label" style="margin-bottom: 5px;">Weapon Detection</h4>
+                <div class="metric-info">
+                    <div class="metric-value weapon-metrics" id="avgWatchTime">
+                        <span>No</span><div class="weapon-detected-conf" id="weapon-detected-conf-no"></div>
+                    </div>
+                    <div class="metric-value weapon-metrics">
+                        <span>Yes</span><span class="weapon-detected-conf" id="weapon-detected-conf-yes"></span>
+                    </div>
+                    <label><a href="#">show more info</a></label>
+                </div>
+            </div>
+
+            <!-- THREATS DETECTECTION  -->
+             <div class="metric-card" id="cardWatchTime">
+                <h4 class="metric-label" style="margin-bottom: 5px;">Threat Detection</h4>
+                <div class="metric-info">
+                    <!-- <div class="metric-value weapon-metrics" id="avgWatchTime">
+                        <span>No</span><div class="weapon-detected-conf" id="weapon-detected-conf-no"></div>
+                    </div>
+                    <div class="metric-value weapon-metrics">
+                        <span>Yes</span><span class="weapon-detected-conf" id="weapon-detected-conf-yes"></span>
+                    </div> -->
+                    <canvas id="threatDetection-piechart" width="160" height="80"></canvas>
+                    <label><a href="#">show more info</a></label>
+                </div>
+            </div>
+
+            <!-- EVENTS LOGGED  -->
+            <div class="metric-card" id="cardWatchTime">
+                <h4 class="metric-label" style="margin-bottom: 5px;">Logged Events</h4>
+                <div class="metric-info">
+                    <label><a href="#">show more info</a></label>
+                </div>
+            </div>
+        </div>
+
+        <!-- Retention Graph -->
+        <div class="model-evaluation-block">
+            <h3 class="section-title">Model Evaluations</h3>
+            <div class="retention-chart">
+                <canvas id="retentionCanvas" width="340" height="120"></canvas>
+            </div>
+        </div>
+
+        <!-- Action Events Log -->
+        <div class="events-block">
+            <h3 class="section-title">Action Events Timestamps
+                <span class="event-count-badge" id="eventCount">5</span>
+            </h3>
+            <div class="events-filter">
+                <button class="filter-btn active" data-filter="all">00:20</button>
+                <button class="filter-btn" data-filter="pause">00:25</button>
+                <button class="filter-btn" data-filter="seek">01:48</button>
+                <button class="filter-btn" data-filter="replay">02:56</button>
+                <button class="filter-btn" data-filter="share">03:59</button>
+            </div>
+            <ul class="events-list" id="eventsList"></ul>
+        </div>
+
+    </aside>
+</main>
