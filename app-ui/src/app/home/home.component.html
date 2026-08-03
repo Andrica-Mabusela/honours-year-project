@@ -4,13 +4,14 @@
     <!-- Left: Video Player + Timeline -->
     <section class="player-section">
         <div class="video-wrapper">
-            <video id="mainVideo" class="video-element">
+            <!-- <video id="mainVideo" class="video-element">
                 <source src="/videos/video_2.mp4" type="video/mp4" />
                 Your browser does not support HTML5 video.
-            </video>
-            <div class="video-overlay" id="videoOverlay">
+            </video> -->
+            <img src="http://localhost:5000/video_feed" width="450" height="450s"/>
+            <!-- <div class="video-overlay" id="videoOverlay">
                 <div class="overlay-icon" id="overlayIcon">▶</div>
-            </div>
+            </div> -->
         </div>
 
         <div id="start-record-btn-wrapper">
@@ -85,15 +86,15 @@
         <!-- Action Events Log -->
         <div class="events-block">
             <h3 class="section-title">Action Events Timestamps
-                <span class="event-count-badge" id="eventCount">5</span>
+                <!-- <span class="event-count-badge" id="eventCount">5</span> -->
             </h3>
-            <div class="events-filter">
+            <!-- <div class="events-filter">
                 <button class="filter-btn active" data-filter="all">00:20</button>
                 <button class="filter-btn" data-filter="pause">00:25</button>
                 <button class="filter-btn" data-filter="seek">01:48</button>
                 <button class="filter-btn" data-filter="replay">02:56</button>
                 <button class="filter-btn" data-filter="share">03:59</button>
-            </div>
+            </div> -->
             <ul class="events-list" id="eventsList"></ul>
         </div>
 

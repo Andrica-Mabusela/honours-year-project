@@ -1,0 +1,27 @@
+/* You can add global styles to this file, and also import other style files */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --uj-orange:   #e87722;
+  --uj-dark-bg:  #0f0f1a;
+  --uj-card-bg:  #1a1a2e;
+  --uj-panel-bg: #16213e;
+  --uj-border:   #2a2a4a;
+  --uj-text:     #e8e8f0;
+  --uj-muted:    #8888aa;
+  --uj-green:    #22e8a0;
+  --uj-red:      #e84422;
+  --uj-blue:     #2280e8;
+  --uj-yellow:   #e8c822;
+  --radius:      10px;
+  --transition:  0.25s ease;
+}
+
+html, body {
+  height: 100%;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: var(--uj-dark-bg);
+  color: var(--uj-text);
+  font-size: 14px;
+  line-height: 1.5;
+}
